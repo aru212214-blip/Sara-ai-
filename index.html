@@ -1,1 +1,50 @@
 
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sara AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <div class="avatar">👩🏻</div>
+
+    <h1>Sara AI</h1>
+    <p class="subtitle">आपकी हिंदी AI दोस्त ❤️</p>
+
+    <div class="status" id="status">
+      नमस्ते! मैं सारा हूँ।
+    </div>
+
+    <div class="chat" id="chat">
+      <p class="sara">
+        सारा: नमस्ते! मुझसे बात कीजिए।
+      </p>
+    </div>
+
+    <button id="micBtn" onclick="startListening()">
+      🎤 मुझसे बात करें
+    </button>
+
+    <input
+      type="text"
+      id="message"
+      placeholder="यहाँ अपना संदेश लिखें..."
+    >
+
+    <button onclick="sendMessage()">
+      भेजें
+    </button>
+
+    <button class="stop" onclick="stopSpeaking()">
+      🔇 आवाज बंद करें
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
