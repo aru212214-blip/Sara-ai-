@@ -1,1 +1,97 @@
 
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #160b32, #34205f);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.app {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  background: #21163e;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 10px 40px #0008;
+}
+
+.avatar {
+  font-size: 90px;
+  background: #39265e;
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  margin: auto;
+  display: grid;
+  place-items: center;
+}
+
+h1 {
+  color: #e8aaff;
+  font-size: 32px;
+}
+
+.subtitle {
+  color: #d3c5e9;
+}
+
+.status {
+  background: #39265e;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.chat {
+  background: #170f2c;
+  border-radius: 12px;
+  padding: 12px;
+  min-height: 100px;
+  text-align: left;
+  margin-bottom: 15px;
+  overflow-wrap: anywhere;
+}
+
+.sara {
+  color: #e8aaff;
+}
+
+.user {
+  color: #9ee6ff;
+  text-align: right;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #a94de8;
+  color: white;
+  font-size: 17px;
+  margin: 7px 0;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.stop {
+  background: #57476e;
+}
